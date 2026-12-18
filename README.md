@@ -81,3 +81,5 @@ async function run() {
 ## Related Resources
 - [Chrome Built-in AI Documentation](https://developer.chrome.com/docs/ai/built-in)
 - [Model Context Protocol (WebMCP)](https://modelcontextprotocol.io/)
+
+> **Note:** Starting with Chrome 159.0.8147.0, the Semantic Embedder API requires an `embeddingSpace: "embeddinggemma-300m"` option in `availability()` and `create()` calls. This project's SDK defaults to that space.
